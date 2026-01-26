@@ -2,6 +2,7 @@
   "Name": "SkeletalFishBoss in SMG2",
   "Author": "Super Hackio",
   "Description": "Kingfin makes his grand return...",
+  "SupportedGames": [ "SB4" ],
 
   "ModuleData": [
     {
