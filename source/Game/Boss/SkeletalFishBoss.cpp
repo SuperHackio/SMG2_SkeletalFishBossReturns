@@ -43,6 +43,9 @@
 
 #include "Game/SkeletalFishBoss_CameraUtil.h"
 
+#define BGM_A "MBGM_SMG_BOSS_09A"
+#define BGM_B "MBGM_SMG_BOSS_09B"
+
 namespace {
     static SkeletalFishBoss::SensorToCollider sColInfo[0xE] = {
         { "Joint01", "BackBone01" },
@@ -509,14 +512,14 @@ void SkeletalFishBoss::exeAppearDemo() {
     }
 
     if (MR::isStep(this, 280)) {
-        MR::startStageBGM("MBGM_SMG_BOSS_09A", false);
+        MR::startStageBGM(BGM_A, false);
     }
 
     MR::startLevelSound(mBossHead, "SE_BM_LV_SKL_BOSS_SWIM_APPEAR", -1, -1, -1);
 
     if (MR::isBckStopped(this)) {
         if (!MR::isPlayingStageBgm()) {
-            MR::startStageBGM("MBGM_SMG_BOSS_09A", false);
+            MR::startStageBGM(BGM_A, false);
         }
 
         _1B4 = 120;
@@ -559,7 +562,7 @@ void SkeletalFishBoss::exePowerUpDemo() {
 
     if (MR::isBckStopped(this)) {
         if (_110 > 1) {
-            MR::startStageBGM("MBGM_SMG_BOSS_09B", false);
+            MR::startStageBGM(BGM_B, false);
         }
 
         _1B4 = 120;
