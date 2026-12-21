@@ -1,0 +1,27 @@
+[
+    {
+        "GroupName": "SkeletalFishBossBreak",
+        "AnimName": [
+            "Break"
+        ],
+        "UniqueName": "FirstBodyExplosion",
+        "EffectName": [
+            "WaterExplosion"
+        ],
+        "JointName": "Joint05",
+        "OffsetX": 0.0,
+        "OffsetY": 0.0,
+        "OffsetZ": 0.0,
+        "ScaleValue": 3.0,
+        "RateValue": 1.0,
+        "LightAffectValue": 0.0,
+        "DrawOrder": "3D",
+        "Affect": [
+            "T",
+            "R"
+        ],
+        "Follow": [
+            "T"
+        ]
+    }
+]

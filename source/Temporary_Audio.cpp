@@ -23,6 +23,13 @@
 // It's also possible that GLE will get it's own standalone implementation. Depends on how easily adding custom sounds becomes once tools are available, because in my opinion, custom sounds shouldn't mandate the use of both GLE and Syati.
 //
 // Also, fun fact, it took me 3 hours to figure out where to put the kmBranch in the first place :^)
+//
+//
+//
+// Update as of December 2026:
+// This code isn't required anymore because we found a dummied WSYS/IBNK in SMG2 and simply put Kingfin's banks from SMG2 into these slots.
+// There is no more need to expand the hardcoded lookup table.
+// Also unrelated, but the provided BSC and SoundIdToInstList fix an issue where some sounds wouldn't play. Giga oversight.
 
 #include "syati.h"
 

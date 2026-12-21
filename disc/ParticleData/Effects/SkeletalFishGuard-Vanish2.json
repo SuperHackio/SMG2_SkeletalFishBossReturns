@@ -1,0 +1,26 @@
+[
+    {
+        "GroupName": "SkeletalFishGuard",
+        "AnimName": [
+            "Break"
+        ],
+        "ContinueAnimEnd": true,
+        "UniqueName": "Vanish2",
+        "EffectName": [
+            "DeathSmokeWaterS"
+        ],
+        "JointName": "Joint01",
+        "OffsetX": 0.0,
+        "OffsetY": 0.0,
+        "OffsetZ": 0.0,
+        "StartFrame": 57,
+        "ScaleValue": 1.5,
+        "RateValue": 1.0,
+        "LightAffectValue": 0.0,
+        "DrawOrder": "3D",
+        "Affect": [
+            "T",
+            "R"
+        ]
+    }
+]

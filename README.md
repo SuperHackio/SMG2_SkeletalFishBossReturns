@@ -6,15 +6,16 @@ This is a port of Kingfin from Super Mario Galaxy. This was done using [Petari](
 Below is a list of everything included:
 - The ObjectData archives Kingfin, his Bonefin Guards, the breakable stone pillars used in Bonefin Galaxy, and the unused breakable shell cones (which are the same class as the used pillars)
 - The "SkeletalFishBoss", "SkeletalFishBossRail", "SubmarineVolcanoBigColumn", and "SubmarineVolcanoSmallColumn" objects in the Editor
-- An edited SMR.szs file that allows Kingfin's sounds to be played (as they are dummied out in vanilla SMG2)
-- An edited ActionSound.arc file that includes edits that were made to ActionSound (mainly regarding the stone Column objects)
-- An edited SoundIdToInstList.arc file that tells the game to load the unused .aw file that contains Kingfin's sounds.
-- An edited Effect.arc file that includes particle effects for all included objects
+- Edits for SMR.szs (BSC, WSYS, IBNK).
+- An edited SoundIdToInstList.arc for loading Kingfin's sounds.
+- Effects and Particles in .json format.
+- A UseResource file for loading Kingfin's sounds.
 
 Below is a list of other things that you will need:
 - [SkeletalFishBoss object documentation](https://smgcommunity.github.io/galaxydatabase/config_SkeletalFishBoss.html)
 - [SkeletalFishBossRail object documentation](https://smgcommunity.github.io/galaxydatabase/config_SkeletalFishBossRail.html)
 - A level editor
+- A particle editor with support for .json files, like [pygapa](https://github.com/AwesomeTMC/pygapa).
 
 Setting up Kingfin works the same way that it does in SMG1.
 
