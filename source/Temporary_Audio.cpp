@@ -27,33 +27,35 @@
 //
 //
 // Update as of December 2026:
-// This code isn't required anymore because we found a dummied WSYS/IBNK in SMG2 and simply put Kingfin's banks from SMG2 into these slots.
+// This code isn't required anymore because we found a dummied WSYS/IBNK in SMG and simply put Kingfin's banks from SMG2 into these slots.
 // There is no more need to expand the hardcoded lookup table.
 // Also unrelated, but the provided BSC and SoundIdToInstList fix an issue where some sounds wouldn't play. Giga oversight.
-
-#include "syati.h"
-
-struct AWMapEntry
-{
-public:
-	s32 WSYSID;
-	s32 FileID;
-};
-
-const AWMapEntry cAWRemapTableCustom[] = {
-	{ 20, 61 },
-
-};
-const s32 cAWRemapTableCustomCount = sizeof(cAWRemapTableCustom) / sizeof(AWMapEntry);
-
-s32 getAdditionalRemaps(s32 WSYSID)
-{
-	for (s32 i = 0; i < cAWRemapTableCustomCount; i++)
-	{
-		if (cAWRemapTableCustom[i].WSYSID == WSYSID)
-			return cAWRemapTableCustom[i].FileID;
-	}
-	return -1;
-}
-
-kmBranch(0x8007C314, getAdditionalRemaps);
+//
+//
+//
+// #include "syati.h"
+//
+// struct AWMapEntry
+// {
+// public:
+// 	s32 WSYSID;
+// 	s32 FileID;
+// };
+//
+// const AWMapEntry cAWRemapTableCustom[] = {
+// 	{ 20, 61 },
+//
+// };
+// const s32 cAWRemapTableCustomCount = sizeof(cAWRemapTableCustom) / sizeof(AWMapEntry);
+//
+// s32 getAdditionalRemaps(s32 WSYSID)
+// {
+// 	for (s32 i = 0; i < cAWRemapTableCustomCount; i++)
+// 	{
+// 		if (cAWRemapTableCustom[i].WSYSID == WSYSID)
+// 			return cAWRemapTableCustom[i].FileID;
+// 	}
+// 	return -1;
+// }
+//
+// kmBranch(0x8007C314, getAdditionalRemaps);
