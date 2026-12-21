@@ -1,0 +1,37 @@
+[
+    {
+        "GroupName": "SkeletalFishGuard",
+        "AnimName": [
+            "Attack",
+            "PowerUp1A",
+            "PowerUp1B",
+            "PowerUp2A",
+            "PowerUp2B",
+            "PowerUp2C",
+            "PowerUp2D",
+            "Swim",
+            "Turn"
+        ],
+        "UniqueName": "BubbleChase",
+        "EffectName": [
+            "TorpedoBubbleChase00",
+            "TorpedoBubbleChase01"
+        ],
+        "JointName": "Fin",
+        "OffsetX": 0.0,
+        "OffsetY": 0.0,
+        "OffsetZ": 0.0,
+        "ScaleValue": 2.5,
+        "RateValue": 1.0,
+        "LightAffectValue": 0.0,
+        "DrawOrder": "3D",
+        "Affect": [
+            "T",
+            "R"
+        ],
+        "Follow": [
+            "T",
+            "R"
+        ]
+    }
+]

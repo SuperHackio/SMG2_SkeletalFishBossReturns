@@ -1,0 +1,39 @@
+[
+    {
+        "GroupName": "SkeletalFishBossHeadA",
+        "AnimName": [
+            "BattleStart",
+            "Bite",
+            "Close",
+            "Coming",
+            "Damage",
+            "Down",
+            "Open",
+            "OpenWait",
+            "PowerUp1",
+            "PowerUp2",
+            "PowerUpDamage",
+            "Wait"
+        ],
+        "ContinueAnimEnd": true,
+        "UniqueName": "SwimBubble",
+        "EffectName": [
+            "SkeletalFishBossHeadSwimBubble"
+        ],
+        "JointName": "Head",
+        "OffsetX": 0.0,
+        "OffsetY": 0.0,
+        "OffsetZ": 0.0,
+        "ScaleValue": 1.0,
+        "RateValue": 1.0,
+        "LightAffectValue": 0.0,
+        "DrawOrder": "3D",
+        "Affect": [
+            "T",
+            "R"
+        ],
+        "Follow": [
+            "T"
+        ]
+    }
+]
